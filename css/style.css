@@ -85,7 +85,7 @@ h1, h3 {
 .cards {
     display: flex;
     justify-content: space-evenly;
-    margin: 11.5% 5%;
+    margin: 7.5% 5%;
 }
 
 .card-title {
